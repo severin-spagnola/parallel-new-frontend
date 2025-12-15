@@ -21,8 +21,8 @@ export default function Sidebar({
   const navItems = [
     { label: "Manager" },
     { label: "Team" },
-    { label: "Inbox" },
-    { label: "IDE" },
+    // { label: "Inbox" }, // Temporarily hidden
+    // { label: "IDE" },   // Temporarily hidden
     { label: "Intelligence", route: "/app/intelligence/personal" },
     { label: "Settings", route: "/app/settings" },
   ];

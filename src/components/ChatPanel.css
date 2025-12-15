@@ -4,6 +4,7 @@
   gap: 16px;
   min-height: 0;
   height: 100%;
+  position: relative;
   padding: 20px;
   border-radius: var(--radius-lg);
   background: transparent;
@@ -19,12 +20,15 @@
   flex-direction: column;
   gap: 12px;
   padding-right: 6px;
-  padding-bottom: 110px; /* leave room for sticky input */
+  padding-bottom: 140px; /* leave room for sticky input */
+  scroll-padding-bottom: 140px;
 }
 
 .input-container {
   position: sticky;
   bottom: 0;
+  left: 0;
+  right: 0;
   display: flex;
   gap: 10px;
   padding: 12px;
@@ -34,7 +38,7 @@
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-soft);
   backdrop-filter: var(--blur);
-  z-index: 2;
+  z-index: 5;
   flex-wrap: wrap;
 }
 
@@ -124,7 +128,8 @@
   }
 
   .input-container {
-    position: static;
+    position: sticky;
+    bottom: 0;
     background: var(--panel-strong);
     border-top: 1px solid var(--border);
   }
